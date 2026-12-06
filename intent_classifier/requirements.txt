@@ -1,0 +1,3 @@
+masfactory
+python-dotenv
+pyarrow

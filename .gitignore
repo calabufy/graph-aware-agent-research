@@ -3,3 +3,9 @@ gpt
 **/upstream/
 */STaRK-MAG/data/
 **/.venv/
+
+# Generated benchmark requests and local evaluation results
+intent_classifier/data/
+intent_classifier/results/
+.env
+__pycache__/
